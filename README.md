@@ -1,73 +1,106 @@
-# Welcome to your Lovable project
+ ## Project info
 
-## Project info
+**URL**: https://resume-builder-pro-phi.vercel.app/
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+# Resume Builder Pro
 
-## How can I edit this code?
+Resume Builder Pro is a Vite + React + TypeScript starter app with shadcn/ui components and TailwindCSS that provides a web-based resume editor, templates, and export capabilities.
 
-There are several ways of editing your application.
+## Features
 
-**Use Lovable**
+- WYSIWYG resume editor and live preview
+- Template gallery with previews, includes pagination, searching, filtering
+- Image editor for profile photos, enables cropping, rotating, zooming.
+- Export to PDF (via jspdf/html2canvas)
+- Persistent local state with `zustand`
+- Tailwind + shadcn UI primitives for rapid UI composition
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+- Vite
+- React 18 + TypeScript
+- TailwindCSS
+- shadcn/ui (Radix primitives)
+- Zustand for state
+- jspdf / html2canvas for PDF export
 
-**Use your preferred IDE**
+## Repo Structure (high level)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- `src/` — application source code
+	- `components/` — UI components and pages
+	- `lib/` — utilities
+	- `stores/` — global state (e.g. `resumeStore.ts`, `authStore.ts`)
+	- `data/` — templates and sample data
+- `public/` — static assets
+- `index.html` — app entry
+- `package.json` — scripts & dependencies
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Prerequisites
 
-Follow these steps:
+You can use Bun, npm or pnpm. This repo contains `bun.lockb` and is compatible with Bun.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Quick Start
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Using Bun (recommended when available):
 
-# Step 3: Install the necessary dependencies.
-npm i
+```bash
+bun install
+bun run dev
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Using npm:
+
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Using pnpm:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+pnpm install
+pnpm dev
+```
 
-**Use GitHub Codespaces**
+### Common Scripts
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- `dev` — start the Vite dev server
+- `build` — build production assets
+- `build:dev` — build with development mode
+- `preview` — preview the production build locally
+- `lint` — run ESLint
 
-## What technologies are used for this project?
+Run them with `npm run <script>` or `bun run <script>`.
 
-This project is built with:
+## Building for Production
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```bash
+npm run build
+npm run preview
+```
 
-## How can I deploy this project?
+(Or use `bun run build` / `bun run preview`.)
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Contributing
 
-## Can I connect a custom domain to my Lovable project?
+Contributions are welcome. Suggested workflow:
 
-Yes, you can!
+1. Fork the repo
+2. Create a feature branch
+3. Open a PR with a clear description and any screenshots
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Please run linters and ensure the dev server builds locally before submitting a PR.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Where to look first
+
+- `src/components/editor/ResumeEditor.tsx` — resume editing UI
+- `src/components/editor/ResumePreview.tsx` — live preview and print/export
+- `src/data/templates.ts` — resume templates included
+
+## Notes
+
+- This README is a starting point; update with project-specific details such as license, deployment instructions, or CI when available.
+
+## License
+
+Specify your license here (e.g. MIT). If you don't yet have one, add a `LICENSE` file.

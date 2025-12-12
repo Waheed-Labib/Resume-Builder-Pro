@@ -97,10 +97,4 @@ Please run linters and ensure the dev server builds locally before submitting a 
 - `src/components/editor/ResumePreview.tsx` — live preview and print/export
 - `src/data/templates.ts` — resume templates included
 
-## Notes
 
-- This README is a starting point; update with project-specific details such as license, deployment instructions, or CI when available.
-
-## License
-
-Specify your license here (e.g. MIT). If you don't yet have one, add a `LICENSE` file.
